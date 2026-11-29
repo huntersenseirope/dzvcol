@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Quantum Signal Encoding Benchmarks"
+type: software
+authors:
+  - family-names: "Chaharlang"
+    given-names: "Javad"
+repository-code: "https://github.com/javad-chaharlang/quantum-signal-lab"
+url: "https://github.com/javad-chaharlang/quantum-signal-lab"
+version: 0.6.0
+license: Apache-2.0
+keywords:
+  - quantum signal processing
+  - quantum audio
+  - quantum image representation
+  - Qiskit
+  - reproducible research
+abstract: >-
+  Reproducible Qiskit implementations and benchmarks for representing classical
+  audio and image signals in quantum states, including reconstruction, circuit
+  resources, shot sensitivity, and noise analysis.

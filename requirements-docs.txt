@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+mkdocs-material>=9.6,<10
+nbclient>=0.10,<1
+nbformat>=5.10,<6
+ipykernel>=6.29,<8
